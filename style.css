@@ -1,0 +1,20 @@
+.Tabla {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid gray;
+}
+
+.Tabla th,
+.Tabla td {
+  padding: 12px;
+  border-bottom: 1px solid gray;
+  text-align: left;
+}
+
+.Tabla th{
+  background: lightgreen;
+}
+
+.Tabla tbody tr:nth-child(odd) {
+  background: lightgray;
+}
